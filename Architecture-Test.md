@@ -10,8 +10,16 @@ Furthermore exists some neccesary activities for covering the project totally as
 # * Technologies used to achieve the goal
 It is proposed to use a microservice architecture with dockers. Microservices describes a particular way of designing software applications like sets of independent implementation services. It has evolved from the traditional service-oriented architecture (SOA) with flexible coupling of components to components and infrastructure of decoupled services. The microservices are based on business capabilities independently of the Implementation platform that are usually fully automated.
 Among the components of the architecture are the followings:
+
 API MANAGEMENT: NGNIX is used as API Management for load balancing between several instances of the API microservice and to provide security at the transport level with the HTTPS protocol with its respective digital certificate and support for TLS protocol.
 
+MySQL DATABASE: relational database that has the information of suppliers, thermostats, users and user roles of the API.
+
+MICROSERVICE INTEGRATOR PROVIDER: Microservice with the purpose of integrate and comunicate with different API providers of thermostats, in this case only with the partner of the api. This microservice can be implemented over Spring Boot, NodeJS-Server or JAX-RS with Apache Camel for the integration of services. Furthermore this microservice will comunicate with MySQL and leave traces with log4j.
+
+MICROSERVICE API: Microservice with the purpose of exposing the API to set the mode and temperature of the thermostats and that can be implemented with Spring Boot, NodeJS-Server or JAX-RS with Apache Camel for the integration of services. This microservice will communicate with the MySQL and leave traces with log4j.
+
+*DATABASE IN MEMORY: Redis could be used for information that needed persist for example: url of API or any permission within of the platform and thus avoid go to disk for get data.
 
 # * Overall architecture of the system
 ![Solution Architecture Diagram](https://github.com/marcelleonlafebre/TestCode2/blob/master/Solution%20Architecture%20Diagram.JPG)Welcome to the TestCode2 wiki!
