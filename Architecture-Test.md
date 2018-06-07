@@ -24,14 +24,15 @@ MICROSERVICE API: Microservice with the purpose of exposing the API to set the m
 
 # * Overall architecture of the system
 
-It is worth emphasizing that JSON service will be used because of its light format and because there will also be a direct connection (in addition to wifi connection) to set the thermostats.
+It is worth emphasizing that JSON services will be used because of its light format and because there will also be a direct connection (in addition to wifi connection) to set the thermostats.
 
 With this propose architecture for the solution we achieve the two basic goals: to set the mode and temperature of the thermostats throught the API designed and the microservice for integrating differents providers API in the future.
 
 Below I show you the general diagram of the system architecture and leave the links of the files that contain the definition of the API designed:
 
-![Solution Architecture Diagram](https://github.com/marcelleonlafebre/TestCode2/blob/master/Solution%20Architecture%20Diagram.JPG)
-
 [Service definition JSON](https://github.com/marcelleonlafebre/TestCode2/blob/master/marcelleonlafebre_ThermostatControlAPI_1.0.0_swagger.json)
 
 [Service definition YAML](https://github.com/marcelleonlafebre/TestCode2/blob/master/marcelleonlafebre_ThermostatControlAPI_1.0.0_swagger.yaml)
+
+![Solution Architecture Diagram](https://github.com/marcelleonlafebre/TestCode2/blob/master/Solution%20Architecture%20Diagram.JPG)
+
