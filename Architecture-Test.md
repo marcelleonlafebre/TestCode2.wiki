@@ -16,7 +16,7 @@ API MANAGEMENT: NGNIX is used as API Management for load balancing between sever
 
 MySQL DATABASE: relational database that has the information of suppliers, thermostats, users and user roles of the API.
 
-MICROSERVICE INTEGRATOR PROVIDER: Microservice with the purpose of integrate and comunicate with different API providers of thermostats, in this case only with the partner of the api. This microservice can be implemented over Spring Boot, NodeJS-Server or JAX-RS with Apache Camel for the integration of services. Furthermore this microservice will comunicate with MySQL and leave traces with log4j.
+PROVIDER INTEGRATOR MICROSERVICE: Microservice with the purpose of integrate and comunicate with different API providers of thermostats, in this case only with the partner of the api. This microservice can be implemented over Spring Boot, NodeJS-Server or JAX-RS with Apache Camel for the integration of services. Furthermore this microservice will comunicate with MySQL and leave traces with log4j.
 
 MICROSERVICE API: Microservice with the purpose of exposing the API to set the mode and temperature of the thermostats and that can be implemented with Spring Boot, NodeJS-Server or JAX-RS with Apache Camel for the integration of services. This microservice will communicate with the MySQL and leave traces with log4j.
 
