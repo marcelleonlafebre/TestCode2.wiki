@@ -22,4 +22,8 @@ MICROSERVICE API: Microservice with the purpose of exposing the API to set the m
 *DATABASE IN MEMORY: Redis could be used for information that needed persist for example: url of API or any permission within of the platform and thus avoid go to disk for get data.
 
 # * Overall architecture of the system
-![Solution Architecture Diagram](https://github.com/marcelleonlafebre/TestCode2/blob/master/Solution%20Architecture%20Diagram.JPG)Welcome to the TestCode2 wiki!
+
+It is worth emphasizing that JSON service will be used because of its light format and because there will also be a direct connection (in addition to wifi connection) to set the thermostats.
+Below I show you the general diagram of the system architecture and leave the links of the files that contain the definition of the API designed:
+
+![Solution Architecture Diagram](https://github.com/marcelleonlafebre/TestCode2/blob/master/Solution%20Architecture%20Diagram.JPG)
