@@ -8,7 +8,8 @@ The following milestones have the very main tasks and activities for implement t
 
 Furthermore exists some neccesary activities for covering the project totally as documentation and stabilization if is needed. With the 2 developers full stack and me the first deliverable of project can be ready with 130 hours of work. 
 # * Technologies used to achieve the goal
-It is proposed to use a microservice architecture with dockers, this makes that the solution be scalable and easily portable because could be implemented over one on-premise infraestructure or in the cloud. Microservices describes a particular way of designing software applications like sets of independent implementation services. It has evolved from the traditional service-oriented architecture (SOA) with flexible coupling of components to components and infrastructure of decoupled services. The microservices are based on business capabilities independently of the Implementation platform that are usually fully automated.
+It is proposed to use a microservices architecture with "dockers", this makes that the solution be scalable and easily portable because could be implemented over one on-premise infraestructure or in the cloud. Microservices describes a particular way of designing software applications like sets of independent implementation services. It has evolved from the traditional service-oriented architecture (SOA) with flexible coupling of components to components and infrastructure of decoupled services. The microservices are based on business capabilities independently of the Implementation platform that are usually fully automated.
+
 Among the components of the architecture are the followings:
 
 API MANAGEMENT: NGNIX is used as API Management for load balancing between several instances of the API microservice and to provide security at the transport level with the HTTPS protocol with its respective digital certificate and support for TLS protocol.
